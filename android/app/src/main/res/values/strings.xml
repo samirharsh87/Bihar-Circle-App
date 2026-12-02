@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bihar Circle</string>
+    <string name="title_activity_main">Bihar Circle</string>
+    <string name="package_name">in.rms.biharcircle</string>
+    <string name="custom_url_scheme">in.rms.biharcircle</string>
+</resources>

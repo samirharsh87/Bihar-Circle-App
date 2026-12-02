@@ -1,0 +1,7 @@
+{
+  "appId": "in.rms.biharcircle",
+  "appName": "Bihar Circle",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
